@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>साई सुपर डेहोटेर</title>
+<style>
+  /* Reset and base */
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0; padding: 0;
+    background: #00a9e0;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.4;
+  }
+  header {
+    background: #0081b3;
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: #fdd472;
+    text-shadow: 1px 1px 4px #000;
+    user-select: none;
+  }
+  main {
+    max-width: 960px;
+    margin: 20px auto;
+    background: rgba(0,0,0,0.3);
+    border-radius: 10px;
+    padding: 20px;
+  }
+  section {
+    margin-bottom: 30px;
+  }
+  h2 {
+    border-bottom: 3px solid #fdd472;
+    padding-bottom: 8px;
+    font-weight: 800;
+    font-size: 1.9rem;
+    margin-bottom: 15px;
+    user-select: none;
+  }
+  /* Product grid */
+  .products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+  .product-card {
+    background: rgba(255,255,255,0.15);
+    border-radius: 10px;
+    box-shadow: 0 0 8px #fdd472;
+    width: 130px;
+    padding: 12px 8px;
+    text-align: center;
+    user-select: none;
+    transition: background-color 0.3s ease;
+  }
+  .product-card:hover {
+    background: rgba(255,255,255,0.3);
+  }
+  .product-card img {
+    max-width: 100%;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 8px;
+  }
+  .product-card p {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 0;
+    color: #fdd472;
+  }
+  /* Features */
+  ul.features-list {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 0;
+  }
+  ul.features-list li {
+    background: rgba(255,255,255,0.15);
+    margin: 10px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    user-select: none;
+  }
+  /* Contact info */
+  .contact-info {
+    font-size: 1.3rem;
+  }
+  .contact-info p {
+    margin: 8px 0;
+    user-select: text;
+  }
+  .contact-info a {
+    color: #fdd472;
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .contact-info a:hover {
+    text-decoration: underline;
+  }
+  /* Address */
+  .address {
+    text-align: center;
+    background: #00729d;
+    border-radius: 7px;
+    padding: 15px;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #fdd472;
+    user-select: text;
+  }
+  /* Payment */
+  .payment-section p {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+  }
+  .payment-methods {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .payment-method {
+    background: rgba(255,255,255,0.2);
+    width: 120px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #fdd472;
+    text-align: center;
+    padding: 10px;
+    cursor: default;
+    transition: transform 0.3s ease;
+    user-select: none;
+  }
+  .payment-method:hover {
+    transform: scale(1.1);
+  }
+  .payment-method img {
+    max-width: 80px;
+    margin-bottom: 8px;
+  }
+  .payment-method p {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #fdd472;
+  }
+  /* Payment numbers list */
+  ul.payment-numbers {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    list-style: none;
+    padding-left: 0;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  ul.payment-numbers li {
+    background: rgba(255,255,255,0.15);
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-weight: 700;
+  }
+
+  /* Responsive */
+  @media screen and (max-width: 480px) {
+    header {
+      font-size: 2rem;
+      padding: 14px 8px;
+    }
+    .products, .payment-methods {
+      gap: 12px;
+    }
+    .product-card {
+      width: 100px;
+      padding: 8px 6px;
+    }
+    .product-card img {
+      height: 60px;
+    }
+    .payment-method {
+      width: 90px;
+      padding: 8px 6px;
+    }
+    .payment-method img {
+      max-width: 60px;
+    }
+    ul.features-list li, ul.payment-numbers li {
+      font-size: 1.1rem;
+      padding: 10px 12px;
+    }
+    .contact-info {
+      font-size: 1.2rem;
+    }
+  }
+</style>
+</head>
+<body>
+<header>साई सुपर डेहोटेर</header>
+<main>
+  <section>
+    <h2>हमारे उत्पाद</h2>
+    <div class="products">
+      <div class="product-card" tabindex="0">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Power_bank_icon.svg/240px-Power_bank_icon.svg.png" alt="पॉवर बैंक" />
+        <p>पॉवर बैंक</p>
+      </div>
+      <div class="product-card" tabindex="0">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Earphone_icon.svg/240px-Earphone_icon.svg.png" alt="एरफोन" />
+        <p>एरफोन</p>
+      </div>
+      <div class="product-card" tabindex="0">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Mobile_charger_Icon.svg/240px-Mobile_charger_Icon.svg.png" alt="मोबाइल चार्जर" />
+        <p>मोबाइल चार्जर</p>
+      </div>
+      <div class="product-card" tabindex="0">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Speakers_Icon.svg/240px-Speakers_Icon.svg.png" alt="स्पीकर" />
+        <p>स्पीकर</p>
+      </div>
+      <div class="product-card" tabindex="0">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Mobile_battery_icon.svg/240px-Mobile_battery_icon.svg.png" alt="फोन बैटरी" />
+        <p>फोन बैटरी</p>
+      </div>
+      <div class="product-card" tabindex="0">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Memory_Card_Icon.svg/240px-Memory_Card_Icon.svg.png" alt="मेमोरी कार्ड" />
+        <p>मेमोरी कार्ड</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>विशेषताएँ</h2>
+    <ul class="features-list">
+      <li>फास्ट चार्ज पॉवरबैंक</li>
+      <li>सुपर साउंड एरफोन</li>
+      <li>मोबाइल स्पीकर और फोन बैटरी</li>
+      <li>सभी प्रकार के मोबाइल चार्जर उपलब्ध</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>संपर्क करें</h2>
+    <div class="contact-info">
+      <p>प्रोप्राइटर: विकास सुतारस</p>
+      <p>फोन: <a href="tel:+919767826234">9767826234</a></p>
+      <p>व्हाट्सएप: <a href="https://wa.me/919028107650" target="_blank" rel="noopener">9028107650</a></p>
+    </div>
+  </section>
+
+  <section class="payment-section">
+    <h2>भुगतान के तरीके (Payment Methods)</h2>
+    <p>हम निम्नलिखित भुगतान विकल्प स्वीकार करते हैं:</p>
+    <div class="payment-methods">
+      <div class="payment-method" title="Paytm">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Paytm_logo.svg/240px-Paytm_logo.svg.png" alt="Paytm Logo" />
+        <p>Paytm</p>
+      </div>
+      <div class="payment-method" title="PhonePe">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/PhonePe_Logo.png/240px-PhonePe_Logo.png" alt="PhonePe Logo" />
+        <p>PhonePe</p>
+      </div>
+      <div class="payment-method" title="Google Pay">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Google_%22G%22_Logo.svg/512px-Google_%22G%22_Logo.svg.png" alt="Google Pay Logo" />
+        <p>Google Pay</p>
+      </div>
+      <div class="payment-method" title="UPI">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/UPI_Logo.svg/240px-UPI_Logo.svg.png" alt="UPI Logo" />
+        <p>UPI</p>
+      </div>
+    </div>
+    <p style="margin-top:15px; max-width: 600px; margin-left:auto; margin-right:auto; user-select:text;">
+      पेमेंट के लिए नीचे दिए गए नंबरों पर आप QR कोड स्कैन कर या भुगतान कर सकते हैं:
+    </p>
+    <ul class="payment-numbers">
+      <li><b>Paytm / PhonePe / Google Pay / UPI:</b> 9767826234</li>
+      <li><b>व्हाट्सएप:</b> 9028107650</li>
+    </ul>
+  </section>
+
+  <section class="address">
+    <p>स्थान: लळवा रोड सावरखेडी, न. पि. राजा, जि. बुलढाणा</p>
+  </section>
+</main>
+</body>
+</html>
